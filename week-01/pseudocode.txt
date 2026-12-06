@@ -1,0 +1,16 @@
+START
+SET attempts TO 0
+WHILE attempts < 3
+GET username
+GET password
+IF username AND password are correct
+THEN 
+SHOW "Welcome"
+STOP
+ELSE
+SET attempts TO attempts +1
+SHOW " incorrect username or password"
+END IF 
+END WHILE
+SHOW "account locked"
+END
