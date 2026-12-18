@@ -43,3 +43,11 @@ h2{
     margin-bottom: 20px;
     border-left: 5px solid turquoise;
 }
+.row {
+    display: flex; /* 1. turn flexbox on */
+    flex-wrap: wrap; /* 2. let cards wrap to a new line */
+    gap: 1rem; /* 3. space between cards */
+}
+.row .card {
+    flex: 1 1 220px; /* flex: grow shrink starting-size; */
+}
