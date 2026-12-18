@@ -1,63 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-      
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Me</title>
-
-</head>
-<body>
-<header>
-        
-    <h1>Pesa Mafisa</h1>
-    <nav>
+  </head>
+  <body>
+    <header>
+      <h1>Pesa Mafisa</h1>
+      <nav>
         <a href="#about">About</a>
         <a href="#hobbies">Hobbies</a>
         <a href="#skills">Skills</a>
         <a href="#goals">Goals</a>
-    </nav>
-</header>
+      </nav>
+    </header>
 
-<main>
-    <section id="about">
+    <main>
+      <section id="about">
         <h2>About Me</h2>
-        <img src="percy.jpg" alt="Pesa Mafisa" width="200">
+        <img src="percy.jpg" alt="Pesa Mafisa" width="200" />
         <p>Hello, I'm Pesa Mafisa. A junior software engineer!</p>
-    </section>
-    <section id="hobbies">
+      </section>
+      <section id="hobbies">
         <h2>Hobbies</h2>
         <ul>
-            <li>Reading</li>
-        <li>Writing</li>
-        <li>Traveling</li>
-    </ul>
-    </section>
-    <section id="skills">
-    <h2>Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Git</li>
-    </ul>
-    </section>
-    <section id="goals">
-    <h2>Goals</h2>
-    <ol>
-        <li>Become a full-stack developer</li>
-        <li>Contribute to open-source projects</li>
-        <li>Build innovative web applications</li>
-    </ol>
-    </section>
+          <li>Reading</li>
+          <li>Writing</li>
+          <li>Traveling</li>
+        </ul>
+      </section>
+      <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Git</li>
+        </ul>
+      </section>
+      <section id="goals">
+        <h2>Goals</h2>
+        <ol>
+          <li>Become a full-stack developer</li>
+          <li>Contribute to open-source projects</li>
+          <li>Build innovative web applications</li>
+        </ol>
+      </section>
+      <table>
+        <caption>My course modules</caption>
+        <thead>
+          <tr>
+            <th>Module</th>
+            <th>Credits</th>
+            </tr>
+            </thead>
+        <tbody>
+            <tr>
+                <td>KM-01</td>
+                <td>NQF level 6</td>
+                </tr>
+                </tbody>
+      </table>
+      <form action="submit-form.php" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+        <label for="reason">Reason for Contact:</label>
+        <select id="reason" name="reason" required>
+            <option value="general">General Inquiry</option>
+            <option value="feedback">Feedback</option>
+            <option value="support">Support request</option>
+        </select>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+        <button type="submit">Submit</button>
+        </form>
     </main>
 
     <footer>
-        
-    <a href="https://www.linkedin.com/in/pesamafisa/" target="_blank">LinkedIn</a>
-    <a href="https://github.com/mokoneluna-art" target="_blank">GitHub</a>
-    <a href="pseudocode.txt">My Login pseudocode</a>
-        <p>&copy; 2026 Pesa Mafisa. All rights reserved.</p>
-        </footer>
-</body>
+      <a href="https://www.linkedin.com/in/pesamafisa/" target="_blank"
+        >LinkedIn</a
+      >
+      <a href="https://github.com/mokoneluna-art" target="_blank">GitHub</a>
+      <a href="pseudocode.txt">My Login pseudocode</a>
+      <p>&copy; 2026 Pesa Mafisa. All rights reserved.</p>
+    </footer>
+  </body>
 </html>
